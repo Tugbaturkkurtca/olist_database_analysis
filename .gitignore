@@ -1,1 +1,14 @@
+# Olist dataset
+olist_data/*.csv
+olist_data/*.zip
+
+# Python temporary files
+.venv/
+__pycache__/
 .ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pgpass
